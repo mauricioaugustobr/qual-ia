@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>QUALIA — qual IA usar e qual plano assinar</title>
+  <meta name="description" content="Responda 10 perguntas sobre seu dia a dia e descubra qual IA usar e qual plano assinar. Roda 100% no navegador.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <section id="intro" class="card">
+      <p class="tag">QUALIA</p>
+      <h1>Qual IA combina com o seu dia a dia?</h1>
+      <p class="lead">10 perguntas rápidas. No fim você recebe a IA que mais combina com você e o plano que vale a pena assinar (ou se o gratuito já basta).</p>
+      <button id="start" class="btn">Começar</button>
+      <p class="fine">Nada é enviado pra lugar nenhum: tudo roda no seu navegador.</p>
+    </section>
+
+    <section id="quiz" class="card" hidden>
+      <div class="progress" aria-hidden="true"><span id="bar"></span></div>
+      <p class="step" id="step"></p>
+      <h2 id="question"></h2>
+      <div id="options" class="options" role="list"></div>
+      <button id="back" class="link">← Voltar</button>
+    </section>
+
+    <section id="result" class="card" hidden>
+      <p class="tag">Seu resultado</p>
+      <h2 id="r-name"></h2>
+      <p id="r-why" class="lead"></p>
+      <div class="plan">
+        <p class="plan-label">Plano recomendado</p>
+        <p id="r-plan" class="plan-name"></p>
+        <p id="r-plan-why"></p>
+        <a id="r-link" class="btn" target="_blank" rel="noopener">Ver planos e preços oficiais</a>
+      </div>
+      <h3>Também combinam com você</h3>
+      <ol id="r-others" class="others"></ol>
+      <p class="fine">Preços e limites mudam com frequência: confira sempre na página oficial antes de assinar.</p>
+      <button id="restart" class="link">Refazer o quiz</button>
+    </section>
+  </main>
+  <footer>Open source (MIT) · <a href="https://github.com/mauricioaugustobr/qual-ia" target="_blank" rel="noopener">GitHub</a></footer>
+  <script src="app.js"></script>
+</body>
+</html>
