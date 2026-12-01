@@ -171,7 +171,8 @@ function score() {
   });
   const ranking = Object.entries(totals).sort((a, b) => b[1] - a[1]);
   // Intensidade 0–5 vira nível de uso; o orçamento limita o plano sugerido.
-  const usage = int <= 1 ? 0 : int <= 3 ? 1 : 2;
+  // Quem usa "o dia inteiro" (3) já entra no nível mais alto.
+  const usage = int <= 1 ? 0 : int === 2 ? 1 : 2;
   const tier = Math.min(usage, budget);
   return { ranking, tier, usage, budget };
 }
